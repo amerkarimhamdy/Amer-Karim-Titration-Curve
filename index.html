@@ -50,6 +50,7 @@
   .cell .k { color:var(--dim); font-size:12.5px; }
   .cell .v { font-size:17px; color:#5d4b6b; direction:ltr; text-align:left; font-family:"Cascadia Mono", Consolas, "Courier New", monospace; }
   .cell .v b { color:var(--pink); font-weight:600; }
+  .cell .v.ar { direction:rtl; text-align:right; font-family:inherit; font-size:16px; }
   .msg { min-height:20px; font-size:13.5px; margin-top:10px; }
   .msg.bad { color:#c2517a; }
   .msg.good { color:#6f8f76; }
@@ -97,7 +98,7 @@
     </div>
     <div class="out three">
       <div class="cell"><div class="k">الأس الهيدروجيني</div><div class="v" id="pHOut">-</div></div>
-      <div class="cell"><div class="k">المنطقة</div><div class="v" id="regionOut">-</div></div>
+      <div class="cell"><div class="k">المنطقة</div><div class="v ar" id="regionOut">-</div></div>
       <div class="cell"><div class="k">نسبة الحجم المضاف للتكافؤ</div><div class="v" id="fracOut">-</div></div>
     </div>
     <div class="msg" id="note2"></div>
