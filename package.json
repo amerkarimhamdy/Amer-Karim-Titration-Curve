@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-titration-curve",
+  "version": "1.0.0",
+  "description": "The titration curve in Arabic: the pH at any volume of base added, the equivalence point, the buffer half-way point, and the shape of the curve for a strong or a weak acid",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "titration", "pH", "buffer", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
